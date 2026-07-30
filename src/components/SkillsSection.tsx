@@ -66,14 +66,14 @@ export default function SkillsSection({ skills }: { skills: Skill[] }) {
           className="text-center mb-16"
         >
           <span className="inline-block font-mono text-sm text-primary dark:text-secondary mb-4 px-4 py-1.5 rounded-full bg-primary/10 dark:bg-primary/20">
-            {"// keahlian"}
+            {"// skills"}
           </span>
           <h2 className="text-4xl sm:text-5xl font-bold text-text-primary dark:text-dark-text">
             My <span className="text-gradient">Skills</span>
           </h2>
           <p className="mt-4 text-lg text-text-secondary dark:text-dark-text-secondary max-w-2xl mx-auto">
-            Teknologi dan tools yang saya kuasai untuk membangun solusi digital
-            yang berkualitas.
+            Technologies and tools I master to build high-quality digital
+            solutions.
           </p>
         </motion.div>
 

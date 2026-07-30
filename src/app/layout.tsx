@@ -15,9 +15,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Fathur Rahman | Full Stack Developer Portfolio",
+  title: "Fathur Rizqi | Full Stack Developer Portfolio",
   description:
-    "Portfolio profesional Fathur Rahman — Full Stack Developer berpengalaman dalam membangun aplikasi web modern dengan React, Next.js, Node.js, dan teknologi terkini.",
+    "Professional portfolio of Fathur Rizqi — Full Stack Developer experienced in building modern web applications with React, Next.js, Node.js, and cutting-edge technologies.",
   keywords: [
     "portfolio",
     "full stack developer",
@@ -26,11 +26,11 @@ export const metadata: Metadata = {
     "next.js",
     "node.js",
   ],
-  authors: [{ name: "Fathur Rahman" }],
+  authors: [{ name: "Fathur Rizqi" }],
   openGraph: {
-    title: "Fathur Rahman | Full Stack Developer",
+    title: "Fathur Rizqi | Full Stack Developer",
     description:
-      "Portfolio profesional Fathur Rahman — Full Stack Developer",
+      "Professional portfolio of Fathur Rizqi — Full Stack Developer",
     type: "website",
   },
 };
@@ -42,7 +42,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="id"
+      lang="en"
       className={`${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col font-sans">{children}</body>

@@ -1,136 +1,181 @@
 {
   "profile": {
-    "name": "Fathur Rahman",
-    "title": "Full Stack Developer",
-    "bio": "Seorang developer yang passionate dalam membangun aplikasi web modern dan solusi digital yang inovatif. Berpengalaman dalam pengembangan full-stack dengan fokus pada performa, user experience, dan clean code.",
+    "name": "Fathur Rizqi",
+    "title": "Software Engineer & Full-Stack Developer",
+    "bio": "Informatics Engineering student at UIN Alauddin Makassar with a strong interest in software development (Full-Stack Web & Mobile). Experienced in leading technology communities as Co-lead of GDG on Campus, with solid technical skills in modern frameworks, network infrastructure, and AI-based automation.",
     "photo": "/images/profile.jpg",
-    "location": "Indonesia",
-    "email": "fathur@example.com",
-    "phone": "+62 812 3456 7890",
+    "location": "Makassar, Indonesia",
+    "email": "fathurrizqis.djafar@gmail.com",
+    "phone": "+62 82278316363",
     "socials": [
-      { "platform": "GitHub", "url": "https://github.com/fathur", "icon": "github" },
-      { "platform": "LinkedIn", "url": "https://linkedin.com/in/fathur", "icon": "linkedin" },
-      { "platform": "Instagram", "url": "https://instagram.com/fathur", "icon": "instagram" },
-      { "platform": "Twitter", "url": "https://twitter.com/fathur", "icon": "twitter" }
+      {
+        "platform": "GitHub",
+        "url": "https://github.com/fathurdja",
+        "icon": "github"
+      },
+      {
+        "platform": "LinkedIn",
+        "url": "https://www.linkedin.com/in/fathur-rizqi-275b7a266?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+        "icon": "linkedin"
+      },
+      {
+        "platform": "Instagram",
+        "url": "https://www.instagram.com/fthur_rzq?igsh=cWRsOW9yNmt5a2Vz",
+        "icon": "instagram"
+      }
     ]
   },
   "projects": [
     {
       "id": "proj-1",
-      "title": "E-Commerce Platform",
-      "description": "Platform e-commerce modern dengan fitur real-time inventory, payment gateway integration, dan admin dashboard yang komprehensif.",
-      "techStack": ["Next.js", "TypeScript", "PostgreSQL", "Stripe", "Tailwind CSS"],
-      "image": "/images/projects/ecommerce.jpg",
-      "link": "https://example.com/ecommerce",
-      "repo": "https://github.com/fathur/ecommerce",
+      "title": "Point of Sale (POS) & Integrated Inventory Management",
+      "description": "Developing a POS system with real-time stock tracking functionality, API integration, and mobile and backend components for business operational optimization.",
+      "techStack": [
+        "React",
+        "Laravel",
+        "Tailwind CSS",
+        "API"
+      ],
+      "image": "/images/projects/pos.png",
+      "link": "https://filament.fathurrzqn8n.web.id/",
+      "repo": "https://github.com/fathurdja/dashboardKasir",
       "featured": true,
       "category": "Web App"
     },
     {
       "id": "proj-2",
-      "title": "Task Management App",
-      "description": "Aplikasi manajemen tugas kolaboratif dengan fitur real-time updates, drag-and-drop kanban board, dan team management.",
-      "techStack": ["React", "Node.js", "MongoDB", "Socket.io", "Material UI"],
-      "image": "/images/projects/taskapp.jpg",
-      "link": "https://example.com/taskapp",
-      "repo": "https://github.com/fathur/taskapp",
+      "title": "ZeroTier VPN Performance Analysis",
+      "description": "Conducted research on 'Performance Analysis of ZeroTier VPN with Multipath Routing for Self-Hosted Mobile Application Synchronization' and monitored throughput and latency using Python (Pandas/Matplotlib).",
+      "techStack": [
+        "Python",
+        "Pandas",
+        "Matplotlib",
+        "ZeroTier VPN"
+      ],
+      "image": "/images/projects/zerotier.png",
+      "link": "#",
+      "repo": "#",
       "featured": true,
-      "category": "Web App"
+      "category": "Research"
     },
     {
       "id": "proj-3",
-      "title": "Weather Dashboard",
-      "description": "Dashboard cuaca interaktif dengan visualisasi data real-time, prakiraan 7 hari, dan peta cuaca interaktif.",
-      "techStack": ["Vue.js", "D3.js", "OpenWeather API", "Tailwind CSS"],
-      "image": "/images/projects/weather.jpg",
-      "link": "https://example.com/weather",
-      "repo": "https://github.com/fathur/weather",
+      "title": "Workflow Automation with n8n & AI API",
+      "description": "Built an integrated automated workflow to extract data from images into spreadsheets using n8n and Gemini API integration.",
+      "techStack": [
+        "n8n",
+        "Gemini API",
+        "Automation"
+      ],
+      "image": "/images/projects/n8n.png",
+      "link": "#",
+      "repo": "#",
       "featured": true,
-      "category": "Dashboard"
-    },
-    {
-      "id": "proj-4",
-      "title": "Portfolio CMS",
-      "description": "Content Management System untuk portfolio dengan editor visual, media management, dan SEO optimization tools.",
-      "techStack": ["Next.js", "Prisma", "PostgreSQL", "Cloudinary"],
-      "image": "/images/projects/cms.jpg",
-      "link": "https://example.com/cms",
-      "repo": "https://github.com/fathur/cms",
-      "featured": false,
-      "category": "Web App"
-    },
-    {
-      "id": "proj-5",
-      "title": "Chat Application",
-      "description": "Aplikasi chat real-time dengan fitur group chat, file sharing, voice messages, dan end-to-end encryption.",
-      "techStack": ["React Native", "Firebase", "WebRTC", "Node.js"],
-      "image": "/images/projects/chat.jpg",
-      "link": "https://example.com/chat",
-      "repo": "https://github.com/fathur/chat",
-      "featured": false,
-      "category": "Mobile App"
-    },
-    {
-      "id": "proj-6",
-      "title": "Analytics Dashboard",
-      "description": "Dashboard analytics untuk monitoring performa website dengan visualisasi data yang interaktif dan laporan otomatis.",
-      "techStack": ["React", "Chart.js", "Express.js", "Redis", "PostgreSQL"],
-      "image": "/images/projects/analytics.jpg",
-      "link": "https://example.com/analytics",
-      "repo": "https://github.com/fathur/analytics",
-      "featured": false,
-      "category": "Dashboard"
+      "category": "Automation"
     }
   ],
   "skills": [
-    { "id": "skill-1", "name": "JavaScript", "level": 95, "category": "Frontend", "icon": "code" },
-    { "id": "skill-2", "name": "TypeScript", "level": 90, "category": "Frontend", "icon": "code" },
-    { "id": "skill-3", "name": "React", "level": 92, "category": "Frontend", "icon": "component" },
-    { "id": "skill-4", "name": "Next.js", "level": 88, "category": "Frontend", "icon": "globe" },
-    { "id": "skill-5", "name": "Vue.js", "level": 80, "category": "Frontend", "icon": "component" },
-    { "id": "skill-6", "name": "Tailwind CSS", "level": 93, "category": "Frontend", "icon": "palette" },
-    { "id": "skill-7", "name": "Node.js", "level": 88, "category": "Backend", "icon": "server" },
-    { "id": "skill-8", "name": "Express.js", "level": 85, "category": "Backend", "icon": "server" },
-    { "id": "skill-9", "name": "PostgreSQL", "level": 82, "category": "Backend", "icon": "database" },
-    { "id": "skill-10", "name": "MongoDB", "level": 80, "category": "Backend", "icon": "database" },
-    { "id": "skill-11", "name": "Git", "level": 90, "category": "Tools", "icon": "git-branch" },
-    { "id": "skill-12", "name": "Docker", "level": 75, "category": "Tools", "icon": "container" },
-    { "id": "skill-13", "name": "Figma", "level": 78, "category": "Design", "icon": "figma" },
-    { "id": "skill-14", "name": "Python", "level": 76, "category": "Backend", "icon": "code" },
-    { "id": "skill-15", "name": "REST API", "level": 90, "category": "Backend", "icon": "webhook" },
-    { "id": "skill-16", "name": "GraphQL", "level": 72, "category": "Backend", "icon": "webhook" }
+    {
+      "id": "skill-1",
+      "name": "Flutter & Dart",
+      "level": 85,
+      "category": "Mobile",
+      "icon": "code"
+    },
+    {
+      "id": "skill-2",
+      "name": "Jetpack Compose",
+      "level": 80,
+      "category": "Mobile",
+      "icon": "component"
+    },
+    {
+      "id": "skill-3",
+      "name": "React & Next.js",
+      "level": 90,
+      "category": "Frontend",
+      "icon": "globe"
+    },
+    {
+      "id": "skill-4",
+      "name": "Tailwind CSS",
+      "level": 90,
+      "category": "Frontend",
+      "icon": "palette"
+    },
+    {
+      "id": "skill-5",
+      "name": "Laravel & PHP",
+      "level": 85,
+      "category": "Backend",
+      "icon": "server"
+    },
+    {
+      "id": "skill-6",
+      "name": "Filament PHP",
+      "level": 80,
+      "category": "Backend",
+      "icon": "server"
+    },
+    {
+      "id": "skill-7",
+      "name": "Mikrotik",
+      "level": 75,
+      "category": "Infrastructure",
+      "icon": "database"
+    },
+    {
+      "id": "skill-8",
+      "name": "ZeroTier VPN",
+      "level": 80,
+      "category": "Infrastructure",
+      "icon": "globe"
+    },
+    {
+      "id": "skill-9",
+      "name": "Ubuntu Server",
+      "level": 80,
+      "category": "Infrastructure",
+      "icon": "server"
+    },
+    {
+      "id": "skill-10",
+      "name": "Python",
+      "level": 85,
+      "category": "Backend",
+      "icon": "code"
+    },
+    {
+      "id": "skill-11",
+      "name": "n8n & Automation",
+      "level": 85,
+      "category": "Tools",
+      "icon": "webhook"
+    }
   ],
   "experience": [
     {
       "id": "exp-1",
-      "role": "Senior Full Stack Developer",
-      "company": "Tech Startup Indonesia",
-      "period": "2024 - Sekarang",
-      "description": "Memimpin pengembangan platform utama perusahaan menggunakan Next.js dan Node.js. Bertanggung jawab atas arsitektur sistem, code review, dan mentoring junior developer.",
+      "role": "Co-lead, Google Developer Groups (GDG) on Campus",
+      "company": "UIN Alauddin Makassar",
+      "period": "Present",
+      "description": "Leading the campus-level student developer community. Organizing events, fostering collaboration in technology projects, and spreading knowledge related to the Google technology ecosystem.",
       "type": "work"
     },
     {
       "id": "exp-2",
-      "role": "Full Stack Developer",
-      "company": "Digital Agency Jakarta",
-      "period": "2022 - 2024",
-      "description": "Mengembangkan berbagai proyek web untuk klien korporat menggunakan React, Vue.js, dan Express.js. Mengoptimasi performa aplikasi dan implementasi CI/CD pipeline.",
+      "role": "Teaching Assistant - Network Management Practicum",
+      "company": "UIN Alauddin Makassar",
+      "period": "2026",
+      "description": "Compiling practicum modules, laboratory reports, and response questions. Guiding students in applying Mikrotik configuration and network infrastructure management.",
       "type": "work"
     },
     {
       "id": "exp-3",
-      "role": "Frontend Developer",
-      "company": "Software House Bandung",
-      "period": "2020 - 2022",
-      "description": "Membangun antarmuka pengguna responsif untuk aplikasi SaaS menggunakan React dan Tailwind CSS. Kolaborasi erat dengan tim UI/UX untuk implementasi desain pixel-perfect.",
-      "type": "work"
-    },
-    {
-      "id": "exp-4",
-      "role": "S1 Teknik Informatika",
-      "company": "Universitas Teknologi Indonesia",
-      "period": "2016 - 2020",
-      "description": "Lulus dengan predikat cum laude. Fokus pada web development, algoritma, dan software engineering. Aktif dalam komunitas programming kampus.",
+      "role": "Student at University",
+      "company": "UIN Alauddin Makassar",
+      "period": "Present",
+      "description": "Focusing on software engineering, network management, and modern system architecture.",
       "type": "education"
     }
   ]

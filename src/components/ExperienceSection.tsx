@@ -31,14 +31,13 @@ export default function ExperienceSection({
           className="text-center mb-16"
         >
           <span className="inline-block font-mono text-sm text-primary dark:text-secondary mb-4 px-4 py-1.5 rounded-full bg-primary/10 dark:bg-primary/20">
-            {"// pengalaman"}
+            {"// experience"}
           </span>
           <h2 className="text-4xl sm:text-5xl font-bold text-text-primary dark:text-dark-text">
             My <span className="text-gradient">Experience</span>
           </h2>
           <p className="mt-4 text-lg text-text-secondary dark:text-dark-text-secondary max-w-2xl mx-auto">
-            Perjalanan karier profesional dan pendidikan yang membentuk keahlian
-            saya.
+            My professional career journey and education that shaped my skills.
           </p>
         </motion.div>
 
@@ -90,7 +89,7 @@ export default function ExperienceSection({
                           : "bg-purple-100 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400"
                       }`}
                     >
-                      {exp.type === "work" ? "Pekerjaan" : "Pendidikan"}
+                      {exp.type === "work" ? "Work" : "Education"}
                     </span>
                   </div>
 

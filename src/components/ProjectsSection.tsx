@@ -3,6 +3,7 @@
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
 import { ExternalLink, ArrowRight } from "lucide-react";
+import Image from "next/image";
 import { Github } from "@/components/ui/SocialIcons";
 import type { Project } from "@/lib/types";
 
@@ -39,14 +40,14 @@ export default function ProjectsSection({
           className="text-center mb-16"
         >
           <span className="inline-block font-mono text-sm text-primary dark:text-secondary mb-4 px-4 py-1.5 rounded-full bg-primary/10 dark:bg-primary/20">
-            {"// proyek terbaru"}
+            {"// latest projects"}
           </span>
           <h2 className="text-4xl sm:text-5xl font-bold text-text-primary dark:text-dark-text">
             My <span className="text-gradient">Projects</span>
           </h2>
           <p className="mt-4 text-lg text-text-secondary dark:text-dark-text-secondary max-w-2xl mx-auto">
-            Koleksi proyek terbaru yang mencerminkan keahlian dan passion saya
-            dalam pengembangan web.
+            A collection of recent projects reflecting my skills and passion
+            for web development.
           </p>
         </motion.div>
 
@@ -106,8 +107,16 @@ function ProjectCard({
     >
       {/* Project Image / Gradient */}
       <div className="relative h-48 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-primary/80 to-secondary/80" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
+        {project.image && (
+          <Image
+            src={project.image}
+            alt={project.title}
+            fill
+            className="object-cover transition-transform duration-500 group-hover:scale-110"
+          />
+        )}
+        <div className="absolute inset-0 bg-gradient-to-br from-primary/80 to-secondary/80 mix-blend-multiply opacity-50" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-80" />
 
         {/* Featured Badge */}
         {project.featured && (

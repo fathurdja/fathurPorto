@@ -11,11 +11,12 @@ import {
   FolderOpen,
   Award,
 } from "lucide-react";
+import Image from "next/image";
 import type { Profile } from "@/lib/types";
 
 const stats = [
   { icon: FolderOpen, label: "Projects", value: "20+" },
-  { icon: Briefcase, label: "Experience", value: "6+ Years" },
+  { icon: Briefcase, label: "Experience", value: "2+ Years" },
   { icon: Coffee, label: "Cups of Coffee", value: "∞" },
   { icon: Award, label: "Certifications", value: "10+" },
 ];
@@ -42,7 +43,7 @@ export default function AboutSection({ profile }: { profile: Profile }) {
           className="text-center mb-16"
         >
           <span className="inline-block font-mono text-sm text-primary dark:text-secondary mb-4 px-4 py-1.5 rounded-full bg-primary/10 dark:bg-primary/20">
-            {"// tentang saya"}
+            {"// about me"}
           </span>
           <h2 className="text-4xl sm:text-5xl font-bold text-text-primary dark:text-dark-text">
             About <span className="text-gradient">Me</span>
@@ -59,36 +60,32 @@ export default function AboutSection({ profile }: { profile: Profile }) {
           >
             <div className="relative">
               {/* Photo Container */}
-              <div className="relative w-72 h-72 sm:w-80 sm:h-80 rounded-3xl overflow-hidden shadow-2xl shadow-primary/20">
-                <div className="absolute inset-0 bg-gradient-to-br from-primary to-secondary" />
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="text-center text-white">
-                    <Code2 className="w-16 h-16 mx-auto mb-4 opacity-80" />
-                    <p className="text-lg font-medium opacity-80">
-                      {profile.name}
-                    </p>
-                    <p className="text-sm opacity-60">{profile.title}</p>
+              <div className="relative w-72 h-72 sm:w-80 sm:h-80 rounded-3xl overflow-hidden shadow-2xl shadow-primary/20 bg-gradient-to-br from-primary to-secondary">
+                {profile.photo ? (
+                  <Image
+                    src={profile.photo}
+                    alt={profile.name}
+                    fill
+                    className="object-cover"
+                  />
+                ) : (
+                  <div className="absolute inset-0 flex items-center justify-center">
+                    <div className="text-center text-white">
+                      <Code2 className="w-16 h-16 mx-auto mb-4 opacity-80" />
+                      <p className="text-lg font-medium opacity-80">
+                        {profile.name}
+                      </p>
+                      <p className="text-sm opacity-60">{profile.title}</p>
+                    </div>
                   </div>
-                </div>
+                )}
               </div>
 
               {/* Decorative elements */}
               <div className="absolute -top-4 -right-4 w-24 h-24 bg-secondary/20 dark:bg-secondary/10 rounded-2xl -z-10 animate-float" />
               <div className="absolute -bottom-4 -left-4 w-32 h-32 bg-tertiary/30 dark:bg-tertiary/10 rounded-2xl -z-10 animate-float-reverse" />
 
-              {/* Floating badge */}
-              <motion.div
-                animate={{ y: [0, -10, 0] }}
-                transition={{ duration: 3, repeat: Infinity }}
-                className="absolute -right-6 top-8 px-4 py-2 bg-white dark:bg-dark-card rounded-xl shadow-lg border border-tertiary/30 dark:border-dark-border"
-              >
-                <div className="flex items-center gap-2">
-                  <GraduationCap className="w-4 h-4 text-primary" />
-                  <span className="text-sm font-medium text-text-primary dark:text-dark-text">
-                    Cum Laude
-                  </span>
-                </div>
-              </motion.div>
+
 
               <motion.div
                 animate={{ y: [0, 10, 0] }}
@@ -98,7 +95,7 @@ export default function AboutSection({ profile }: { profile: Profile }) {
                 <div className="flex items-center gap-2">
                   <Briefcase className="w-4 h-4 text-secondary" />
                   <span className="text-sm font-medium text-text-primary dark:text-dark-text">
-                    6+ Years Exp
+                    2+ Years Exp
                   </span>
                 </div>
               </motion.div>
@@ -112,8 +109,8 @@ export default function AboutSection({ profile }: { profile: Profile }) {
             transition={{ duration: 0.7, delay: 0.3 }}
           >
             <h3 className="text-2xl sm:text-3xl font-bold text-text-primary dark:text-dark-text mb-6">
-              Passionate developer yang menciptakan{" "}
-              <span className="text-gradient">solusi digital</span> inovatif
+              Passionate developer creating innovative{" "}
+              <span className="text-gradient">digital solutions</span>
             </h3>
 
             <p className="text-text-secondary dark:text-dark-text-secondary leading-relaxed mb-6">
@@ -121,10 +118,10 @@ export default function AboutSection({ profile }: { profile: Profile }) {
             </p>
 
             <p className="text-text-secondary dark:text-dark-text-secondary leading-relaxed mb-8">
-              Saya percaya bahwa teknologi yang baik harus tidak hanya berfungsi
-              dengan sempurna, tetapi juga memberikan pengalaman yang
-              menyenangkan bagi penggunanya. Setiap proyek yang saya kerjakan
-              selalu mengutamakan kualitas, performa, dan user experience.
+              I believe that great technology should not only function
+              flawlessly, but also provide an enjoyable experience for its users.
+              Every project I work on prioritizes quality, performance, and
+              user experience.
             </p>
 
             {/* Stats Grid */}

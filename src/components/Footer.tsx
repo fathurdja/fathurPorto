@@ -74,7 +74,7 @@ export default function Footer({ profile }: { profile: Profile }) {
         {/* Divider */}
         <div className="mt-8 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm text-white/60 flex items-center gap-1">
-            © {new Date().getFullYear()} Fathur Rahman. Made with{" "}
+            © {new Date().getFullYear()} Fathur Rizqi. Made with{" "}
             <Heart className="w-3.5 h-3.5 text-red-400 fill-red-400" /> and{" "}
             <span className="font-mono text-tertiary">Next.js</span>
           </p>

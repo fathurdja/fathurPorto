@@ -45,14 +45,14 @@ export default function ContactSection({ profile }: { profile: Profile }) {
           className="text-center mb-16"
         >
           <span className="inline-block font-mono text-sm text-primary dark:text-secondary mb-4 px-4 py-1.5 rounded-full bg-primary/10 dark:bg-primary/20">
-            {"// kontak"}
+            {"// contact"}
           </span>
           <h2 className="text-4xl sm:text-5xl font-bold text-text-primary dark:text-dark-text">
             Get In <span className="text-gradient">Touch</span>
           </h2>
           <p className="mt-4 text-lg text-text-secondary dark:text-dark-text-secondary max-w-2xl mx-auto">
-            Punya proyek menarik atau ingin berkolaborasi? Jangan ragu untuk
-            menghubungi saya.
+            Have an interesting project or want to collaborate? Feel free to
+            reach out.
           </p>
         </motion.div>
 
@@ -65,7 +65,7 @@ export default function ContactSection({ profile }: { profile: Profile }) {
             className="lg:col-span-2 space-y-6"
           >
             <div className="p-6 rounded-2xl bg-gradient-to-br from-primary to-secondary text-white">
-              <h3 className="text-xl font-bold mb-6">Informasi Kontak</h3>
+              <h3 className="text-xl font-bold mb-6">Contact Information</h3>
               <div className="space-y-5">
                 <div className="flex items-center gap-4">
                   <div className="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center flex-shrink-0">
@@ -110,8 +110,8 @@ export default function ContactSection({ profile }: { profile: Profile }) {
             {/* Quick message */}
             <div className="p-6 rounded-2xl bg-background dark:bg-dark-card border border-tertiary/30 dark:border-dark-border">
               <p className="text-sm text-text-secondary dark:text-dark-text-secondary">
-                💡 Saya biasanya merespons dalam waktu <strong className="text-primary dark:text-secondary">24 jam</strong>. 
-                Untuk proyek mendesak, silakan hubungi via telepon.
+                💡 I usually respond within <strong className="text-primary dark:text-secondary">24 hours</strong>. 
+                For urgent projects, please contact via phone.
               </p>
             </div>
           </motion.div>
@@ -133,7 +133,7 @@ export default function ContactSection({ profile }: { profile: Profile }) {
                     htmlFor="name"
                     className="block text-sm font-medium text-text-primary dark:text-dark-text mb-2"
                   >
-                    Nama Lengkap
+                    Full Name
                   </label>
                   <input
                     id="name"
@@ -173,7 +173,7 @@ export default function ContactSection({ profile }: { profile: Profile }) {
                   htmlFor="subject"
                   className="block text-sm font-medium text-text-primary dark:text-dark-text mb-2"
                 >
-                  Subjek
+                  Subject
                 </label>
                 <input
                   id="subject"
@@ -193,7 +193,7 @@ export default function ContactSection({ profile }: { profile: Profile }) {
                   htmlFor="message"
                   className="block text-sm font-medium text-text-primary dark:text-dark-text mb-2"
                 >
-                  Pesan
+                  Message
                 </label>
                 <textarea
                   id="message"
@@ -203,7 +203,7 @@ export default function ContactSection({ profile }: { profile: Profile }) {
                     setFormData({ ...formData, message: e.target.value })
                   }
                   className="w-full px-4 py-3 rounded-xl bg-background dark:bg-dark-bg border border-tertiary/30 dark:border-dark-border text-text-primary dark:text-dark-text placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all resize-none"
-                  placeholder="Ceritakan tentang proyek Anda..."
+                  placeholder="Tell me about your project..."
                   required
                 />
               </div>
@@ -216,19 +216,19 @@ export default function ContactSection({ profile }: { profile: Profile }) {
                 {formState === "idle" && (
                   <>
                     <Send className="w-5 h-5" />
-                    Kirim Pesan
+                    Send Message
                   </>
                 )}
                 {formState === "sending" && (
                   <>
                     <Loader2 className="w-5 h-5 animate-spin" />
-                    Mengirim...
+                    Sending...
                   </>
                 )}
                 {formState === "sent" && (
                   <>
                     <CheckCircle className="w-5 h-5" />
-                    Pesan Terkirim!
+                    Message Sent!
                   </>
                 )}
               </button>

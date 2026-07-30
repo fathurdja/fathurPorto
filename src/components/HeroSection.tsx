@@ -121,14 +121,14 @@ export default function HeroSection({ profile }: { profile: Profile }) {
               href="#projects"
               className="group relative px-8 py-4 bg-gradient-to-r from-primary to-secondary text-white font-semibold rounded-2xl shadow-lg shadow-primary/25 hover:shadow-xl hover:shadow-primary/30 transition-all duration-300 hover:-translate-y-0.5"
             >
-              <span className="relative z-10">Lihat Portofolio</span>
+              <span className="relative z-10">View Portfolio</span>
               <div className="absolute inset-0 bg-gradient-to-r from-primary-dark to-primary rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
             </a>
             <a
               href="#contact"
               className="px-8 py-4 border-2 border-primary/30 dark:border-secondary/30 text-primary dark:text-secondary font-semibold rounded-2xl hover:bg-primary/5 dark:hover:bg-secondary/5 transition-all duration-300 hover:-translate-y-0.5"
             >
-              Hubungi Saya
+              Contact Me
             </a>
           </motion.div>
 

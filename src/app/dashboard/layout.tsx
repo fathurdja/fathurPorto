@@ -4,8 +4,8 @@ import { authOptions } from "@/app/api/auth/[...nextauth]/route";
 import Sidebar from "@/components/ui/Sidebar";
 
 export const metadata = {
-  title: "Dashboard | Fathur Rahman Portfolio",
-  description: "Admin dashboard to manage portfolio content",
+  title: "Dashboard | Fathur Rizqi Portfolio",
+  description: "Admin dashboard for portfolio management",
 };
 
 export default async function DashboardLayout({
