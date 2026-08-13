@@ -72,6 +72,23 @@
       "repo": "#",
       "featured": true,
       "category": "Automation"
+    },
+    {
+      "id": "proj-4",
+      "title": "SiKuangan - Financial App for MSMEs",
+      "description": "Built a cloud-based financial and stock management app (Google Workspace) for MSMEs. Features include transaction recording, automated reporting, and real-time stock management.",
+      "techStack": [
+        "Google Apps Script",
+        "Google Sheets",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "image": "/images/projects/sikuangan.png",
+      "link": "https://script.google.com/macros/s/AKfycbwItu2QxwbEW2Hh7R36tJKI3tbAo2U8eVw3DI9G5P81KZx05MKOLvK6-IfnXaxp3dcHsw/exec",
+      "repo": "https://github.com/fathurdja/Si-Kuangan-.git",
+      "featured": true,
+      "category": "Web App"
     }
   ],
   "skills": [
