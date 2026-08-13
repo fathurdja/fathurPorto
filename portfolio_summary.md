@@ -28,7 +28,8 @@ Mahasiswa Teknik Informatika di UIN Alauddin Makassar dengan ketertarikan kuat d
 - **Mobile**: Flutter, Dart, Jetpack Compose
 - **Backend**: Laravel, PHP, Filament PHP, Python
 - **Infrastruktur & Jaringan**: Mikrotik, ZeroTier VPN, Ubuntu Server
-- **Tools**: n8n, Otomatisasi
+- **Tools**: n8n, Otomatisasi, Microsoft Office (Excel, Word, PowerPoint), Vibe Coding, Antigravity
+- **Bahasa**: Indonesia, Inggris, Arab
 
 ## Sosial Media
 - GitHub: [fathurdja](https://github.com/fathurdja)

@@ -168,6 +168,48 @@
       "level": 85,
       "category": "Tools",
       "icon": "webhook"
+    },
+    {
+      "id": "skill-12",
+      "name": "Microsoft Office (Excel, Word, Slide)",
+      "level": 90,
+      "category": "Tools",
+      "icon": "layout"
+    },
+    {
+      "id": "skill-13",
+      "name": "Vibe Coding",
+      "level": 90,
+      "category": "Tools",
+      "icon": "code"
+    },
+    {
+      "id": "skill-14",
+      "name": "Antigravity",
+      "level": 90,
+      "category": "Tools",
+      "icon": "zap"
+    },
+    {
+      "id": "skill-15",
+      "name": "Indonesian",
+      "level": 100,
+      "category": "Languages",
+      "icon": "globe"
+    },
+    {
+      "id": "skill-16",
+      "name": "English",
+      "level": 80,
+      "category": "Languages",
+      "icon": "globe"
+    },
+    {
+      "id": "skill-17",
+      "name": "Arabic",
+      "level": 75,
+      "category": "Languages",
+      "icon": "globe"
     }
   ],
   "experience": [
