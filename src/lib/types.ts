@@ -44,9 +44,19 @@ export interface Experience {
   type: 'work' | 'education';
 }
 
+export interface Achievement {
+  id: string;
+  title: string;
+  description: string;
+  image: string;
+  file?: string;
+  category: 'competition' | 'certification';
+}
+
 export interface PortfolioData {
   profile: Profile;
   projects: Project[];
   skills: Skill[];
   experience: Experience[];
+  achievements: Achievement[];
 }

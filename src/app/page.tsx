@@ -4,6 +4,7 @@ import AboutSection from "@/components/AboutSection";
 import ProjectsSection from "@/components/ProjectsSection";
 import SkillsSection from "@/components/SkillsSection";
 import ExperienceSection from "@/components/ExperienceSection";
+import AchievementsSection from "@/components/AchievementsSection";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 import { getPortfolioData } from "@/lib/data";
@@ -22,6 +23,7 @@ export default async function HomePage() {
         <ProjectsSection projects={data.projects} />
         <SkillsSection skills={data.skills} />
         <ExperienceSection experience={data.experience} />
+        <AchievementsSection achievements={data.achievements} />
         <ContactSection profile={data.profile} />
       </main>
       <Footer profile={data.profile} />

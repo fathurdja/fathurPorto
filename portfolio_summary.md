@@ -5,6 +5,18 @@ Makassar, Indonesia | fathurrizqis.djafar@gmail.com | +62 82278316363
 ## Profil
 Mahasiswa Teknik Informatika di UIN Alauddin Makassar dengan ketertarikan kuat dalam pengembangan perangkat lunak (Full-Stack Web & Mobile). Berpengalaman dalam memimpin komunitas teknologi sebagai Co-lead GDG on Campus, dengan kemampuan teknis yang solid dalam framework modern, infrastruktur jaringan, dan otomatisasi berbasis AI.
 
+## Pendidikan
+- **Universitas Islam Negeri Alauddin Makassar** - Teknik Informatika (2022 - Sekarang)
+- **Pondok Modern Darussalam Gontor** - SMP & SMA (2016 - 2021)
+- **SD Islam Al Azhar 34 Makassar** (2009 - 2015)
+
+## Pengalaman Berorganisasi
+- **Co Leader** - Google Developer Group On Campus UIN Alauddin Makassar (2025 - 2026)
+- **Kabid Keilmuan Lanjutan** - Inready Workgroup (2025 - 2026)
+- **Mobile Developer** - Google Developer Group On Campus UIN Alauddin Makassar (2024 - 2025)
+- **Anggota Bidang Bootcamp** - Inready Workgroup (2024 - 2025)
+- **Bagian Laundry** - Organisasi Pelajar Pondok Modern (OPPM) (2020 - 2021)
+
 ## Pengalaman
 - **Co-lead, Google Developer Groups (GDG) on Campus** - UIN Alauddin Makassar (Sekarang)
   Memimpin komunitas pengembang mahasiswa tingkat kampus. Mengorganisir acara, mendorong kolaborasi dalam proyek teknologi, dan menyebarkan pengetahuan terkait ekosistem teknologi Google.

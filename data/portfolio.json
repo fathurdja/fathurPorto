@@ -237,5 +237,29 @@
       "description": "Focusing on software engineering, network management, and modern system architecture.",
       "type": "education"
     }
+  ],
+  "achievements": [
+    {
+      "id": "ach-1",
+      "title": "International Festival of Language and Culture (IFLC) Competition",
+      "description": "Participant/Winner in the IFLC Competition.",
+      "image": "/images/achievements/iflc-competition.jpeg",
+      "category": "competition"
+    },
+    {
+      "id": "ach-2",
+      "title": "International Science Symposium (ISS) Competition",
+      "description": "Participant/Winner in the ISS Competition.",
+      "image": "/images/achievements/iss-competition.jpeg",
+      "category": "competition"
+    },
+    {
+      "id": "ach-3",
+      "title": "Sertifikat AI Co-Creation Lab Makassar",
+      "description": "Certification from AI Co-Creation Lab Makassar.",
+      "image": "/images/achievements/sertifikat-ai-lab.pdf",
+      "file": "/images/achievements/sertifikat-ai-lab.pdf",
+      "category": "certification"
+    }
   ]
 }

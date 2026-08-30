@@ -1,6 +1,6 @@
 import { promises as fs } from 'fs';
 import path from 'path';
-import type { PortfolioData, Project, Skill, Experience, Profile } from './types';
+import type { PortfolioData, Project, Skill, Experience, Profile, Achievement } from './types';
 
 const DATA_FILE = path.join(process.cwd(), 'data', 'portfolio.json');
 
@@ -123,6 +123,41 @@ export async function deleteExperience(id: string): Promise<boolean> {
   const initialLength = data.experience.length;
   data.experience = data.experience.filter(e => e.id !== id);
   if (data.experience.length === initialLength) return false;
+  await savePortfolioData(data);
+  return true;
+}
+
+// Achievements
+export async function getAchievements(): Promise<Achievement[]> {
+  const data = await getPortfolioData();
+  return data.achievements || [];
+}
+
+export async function createAchievement(achievement: Achievement): Promise<Achievement> {
+  const data = await getPortfolioData();
+  achievement.id = `ach-${Date.now()}`;
+  if (!data.achievements) data.achievements = [];
+  data.achievements.push(achievement);
+  await savePortfolioData(data);
+  return achievement;
+}
+
+export async function updateAchievement(id: string, updated: Partial<Achievement>): Promise<Achievement | null> {
+  const data = await getPortfolioData();
+  if (!data.achievements) data.achievements = [];
+  const index = data.achievements.findIndex(a => a.id === id);
+  if (index === -1) return null;
+  data.achievements[index] = { ...data.achievements[index], ...updated };
+  await savePortfolioData(data);
+  return data.achievements[index];
+}
+
+export async function deleteAchievement(id: string): Promise<boolean> {
+  const data = await getPortfolioData();
+  if (!data.achievements) return false;
+  const initialLength = data.achievements.length;
+  data.achievements = data.achievements.filter(a => a.id !== id);
+  if (data.achievements.length === initialLength) return false;
   await savePortfolioData(data);
   return true;
 }
