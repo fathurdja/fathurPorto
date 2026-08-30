@@ -50,6 +50,7 @@ export interface Achievement {
   description: string;
   image: string;
   file?: string;
+  link?: string;
   category: 'competition' | 'certification';
 }
 
